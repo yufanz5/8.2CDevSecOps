@@ -1,5 +1,5 @@
 sonar.projectKey=yufanz5_8.2CDevSecOps
-sonar.organization=YUFAN ZHANG
+sonar.organization=yufanz5
 
 sonar.host.url=https://sonarcloud.io
 sonar.login=${SONAR_TOKEN}
